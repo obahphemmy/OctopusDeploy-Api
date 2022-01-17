@@ -1,5 +1,7 @@
 import json
 import requests
+import utils.transport
+import utils.session
 octopus_server_uri = 'https://your.octopus.app/api'
 octopus_api_key = 'API-YOURAPIKEY'
 headers = {'X-Octopus-ApiKey': octopus_api_key}
